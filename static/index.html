@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DiloDigital AI</title><link rel="stylesheet" href="/static/style.css"><script src="/static/script.js" defer></script></head>
+<body>
+<aside class="sidebar">
+ <div class="brand"><span class="logo">D</span><div><strong>DiloDigital AI</strong><small>Asistentes empresariales</small></div></div>
+ <p class="label">TUS AGENTES</p><nav id="agents" aria-label="Agentes"></nav>
+ <button id="new-chat" class="new">+ Nueva conversación</button>
+ <p class="label">HISTORIAL</p><nav id="history" aria-label="Conversaciones"></nav>
+ <footer>Microsoft Foundry<small>GPT-5-mini · File Search · Historial</small></footer>
+</aside>
+<main>
+ <header><div><strong id="agent-name">DiloDigital AI</strong><small id="chat-title">Selecciona un agente</small></div><span id="status" role="status">Cargando…</span></header>
+ <section id="messages" aria-label="Mensajes" aria-live="polite"></section>
+ <div class="composer"><form id="chat-form"><textarea id="message" rows="2" maxlength="12000" aria-label="Consulta" placeholder="Escribe tu consulta…" required></textarea><button id="send" type="submit">Enviar ↑</button></form><small>Cada agente conserva su propio contexto. Verifica la información importante.</small></div>
+</main>
+</body></html>
